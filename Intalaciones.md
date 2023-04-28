@@ -1,4 +1,4 @@
-###Intalaciones 
+###Instalaciones 
 
 1. clonar el proyecto
-2. Intalar dependencias
+2. Instalar dependencias
